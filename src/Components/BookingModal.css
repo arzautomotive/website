@@ -1,0 +1,115 @@
+/* --- OVERLAY & BLUR --- */
+.ar-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 40, 97, 0.85); /* Midnight Blue Transparent */
+  backdrop-filter: blur(12px); /* This blurs the background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Apply this class to your main wrapper in the page component */
+.ar-blur-bg {
+  filter: blur(8px);
+  pointer-events: none; /* Disables clicking background while modal is open */
+}
+
+/* --- MODAL CONTENT --- */
+.ar-modal-content {
+  background: #ffffff;
+  width: 100%;
+  max-width: 700px;
+  padding: 60px;
+  position: relative;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  border-left: 8px solid #EC1D23;
+  animation: slideUp 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.ar-modal-close {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #0F2861;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ar-modal-close:hover { color: #EC1D23; transform: rotate(90deg); }
+
+.ar-modal-header { text-align: center; margin-bottom: 40px; }
+.ar-modal-badge { color: #EC1D23; letter-spacing: 4px; font-weight: bold; font-size: 12px; }
+.ar-modal-header h2 { font-size: 2.5rem; color: #0F2861; margin: 10px 0; font-weight: 900; }
+.ar-modal-header p { color: #666; font-size: 1rem; }
+
+/* --- FORM STYLING --- */
+.ar-modal-form { display: flex; flex-direction: column; gap: 20px; }
+
+.ar-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.ar-input-group { display: flex; flex-direction: column; gap: 8px; }
+.ar-input-group label { 
+  display: flex; align-items: center; gap: 8px; 
+  font-weight: bold; color: #0F2861; font-size: 0.9rem;
+}
+
+.ar-input-group input, 
+.ar-input-group select, 
+.ar-input-group textarea {
+  padding: 15px;
+  border: 1px solid #ddd;
+  background: #f9f9f9;
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.ar-input-group input:focus, 
+.ar-input-group select:focus {
+  border-color: #EC1D23;
+  background: #fff;
+}
+
+.ar-input-group textarea { height: 100px; resize: none; }
+.full-width { grid-column: span 2; }
+
+/* --- SUBMIT BUTTON --- */
+.ar-modal-submit {
+  background: #0F2861;
+  color: #fff;
+  border: none;
+  padding: 20px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.4s;
+  margin-top: 10px;
+}
+
+.ar-modal-submit:hover {
+  background: #EC1D23;
+  box-shadow: 0 10px 20px rgba(236, 29, 35, 0.3);
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { opacity: 0; transform: translateY(50px); } to { opacity: 1; transform: translateY(0); } }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 600px) {
+  .ar-form-grid { grid-template-columns: 1fr; }
+  .full-width { grid-column: span 1; }
+  .ar-modal-content { padding: 40px 20px; }
+}

@@ -1,0 +1,10 @@
+.app-root {
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+/* This is triggered by the state in App.jsx */
+.ar-blur-bg {
+  filter: blur(10px) brightness(0.7);
+  pointer-events: none; /* User cannot click links while modal is open */
+  user-select: none;
+}

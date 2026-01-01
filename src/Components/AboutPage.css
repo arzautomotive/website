@@ -1,0 +1,221 @@
+/* --- ROOT & GLOBAL --- */
+.ar-about-master {
+  background-color: #ffffff;
+  font-family: 'Times New Roman', Times, serif;
+  color: #0F2861;
+  overflow-x: hidden;
+}
+
+.ar-about-container { max-width: 1300px; margin: 0 auto; padding: 0 5%; }
+
+/* --- HERO SECTION --- */
+.ar-about-hero {
+  background: #0F2861;
+  height: 90vh;
+  width: 100%;
+}
+
+.ar-about-hero-inner {
+  display: flex;
+  height: 100%;
+}
+
+.ar-about-hero-left {
+  flex: 1;
+  background: #0F2861;
+  display: flex;
+  align-items: center;
+  padding-left: 8%;
+  color: #fff;
+  z-index: 5;
+}
+
+.ar-about-tag { color: #EC1D23; letter-spacing: 6px; font-weight: bold; font-size: 13px; }
+.ar-about-main-title { font-size: 6rem; font-weight: 900; line-height: 0.9; margin: 25px 0; }
+.ar-about-red-glow { color: #EC1D23; text-shadow: 0 0 30px rgba(236, 29, 35, 0.5); }
+
+.ar-about-hero-action { display: flex; align-items: center; gap: 40px; margin-top: 50px; }
+.ar-about-btn-primary { 
+  background: #EC1D23; color: #fff; border: none; padding: 22px 50px; 
+  font-weight: 900; letter-spacing: 1px; cursor: pointer; transition: 0.4s;
+}
+.ar-about-btn-primary:hover { background: #fff; color: #EC1D23; }
+
+.ar-about-exp-num { font-size: 3.5rem; color: #EC1D23; font-weight: 900; line-height: 1; display: block;}
+.ar-about-exp-text { font-size: 0.75rem; letter-spacing: 3px; font-weight: bold; }
+
+.ar-about-hero-right { flex: 1.3; position: relative; }
+.ar-about-hero-img-container { width: 100%; height: 100%; overflow: hidden; }
+.ar-about-zoom-img { width: 100%; height: 100%; object-fit: cover; animation: arZoom 20s infinite alternate; }
+.ar-about-vignette { 
+  position: absolute; inset: 0; 
+  background: linear-gradient(90deg, #0F2861 0%, transparent 40%); 
+}
+
+/* --- STORY SECTION --- */
+.ar-about-story { padding: 140px 0; background: #fff; }
+.ar-about-story-wrapper { display: flex; align-items: center; gap: 100px; }
+
+.ar-about-story-visual { flex: 1; position: relative; }
+.ar-about-main-img { 
+  width: 100%; height: 650px; object-fit: cover; border-radius: 4px; 
+  box-shadow: 30px 30px 0 #0F2861; 
+}
+
+.ar-about-stat-card {
+  position: absolute; bottom: 40px; right: -40px;
+  background: #EC1D23; color: #fff; padding: 40px;
+  text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  animation: arFloat 5s infinite ease-in-out;
+}
+.ar-about-stat-icon { font-size: 3rem; margin-bottom: 10px; }
+
+.ar-about-story-info { flex: 1; }
+.ar-about-sub-heading { font-size: 3.5rem; font-weight: 900; color: #0F2861; margin-bottom: 20px; }
+.ar-about-blue-text { color: #0F2861; }
+.ar-about-accent-line { width: 70px; height: 5px; background: #EC1D23; margin-bottom: 35px; }
+.ar-about-lead-text { font-size: 1.4rem; font-weight: bold; margin-bottom: 25px; line-height: 1.4; }
+
+.ar-about-feature-list { list-style: none; padding: 0; margin-top: 40px; }
+.ar-about-feature-list li { display: flex; align-items: center; gap: 15px; font-weight: bold; margin-bottom: 20px; font-size: 1.1rem; }
+.ar-about-red-dot { color: #EC1D23; font-size: 1.3rem; }
+
+/* --- PILLARS SECTION --- */
+.ar-about-pillars { padding: 120px 0; background: #0F2861; color: #fff; }
+.ar-about-pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+
+.ar-about-pillar-card { 
+  padding: 70px 40px; background: rgba(255,255,255,0.02); 
+  border: 1px solid rgba(255,255,255,0.1); text-align: center; 
+  position: relative; overflow: hidden; transition: 0.5s; 
+}
+
+.ar-about-pillar-card:hover { transform: translateY(-15px); border-color: #EC1D23; }
+.ar-about-pillar-icon { font-size: 3.5rem; color: #EC1D23; margin-bottom: 30px; transition: 0.5s; }
+.ar-about-pillar-card h3 { font-size: 1.6rem; margin-bottom: 15px; }
+
+.ar-about-pillar-hover {
+  position: absolute; bottom: -100%; left: 0; width: 100%; height: 5px; 
+  background: #EC1D23; transition: 0.5s;
+}
+.ar-about-pillar-card:hover .ar-about-pillar-hover { bottom: 0; }
+
+/* --- TEAM SECTION --- */
+.ar-about-team { padding: 120px 0; background: #fdfdfd; text-align: center; }
+.ar-about-team-header { margin-bottom: 80px; }
+.ar-about-team-header p { color: #666; font-size: 1.2rem; margin-top: 10px; }
+
+.ar-about-team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.ar-about-member { text-align: center; }
+.ar-about-member-img { 
+  position: relative; height: 480px; overflow: hidden; margin-bottom: 20px; border-radius: 4px;
+}
+.ar-about-member-img img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s; }
+.ar-about-member-reveal { 
+  position: absolute; inset: 0; background: rgba(15, 40, 97, 0.9); 
+  display: flex; align-items: center; justify-content: center; opacity: 0; transition: 0.5s; 
+}
+.ar-about-member:hover .ar-about-member-reveal { opacity: 1; }
+.ar-about-member:hover img { transform: scale(1.1); }
+.ar-about-member-reveal button { 
+  background: #EC1D23; color: #fff; border: none; padding: 15px 35px; 
+  font-weight: 900; cursor: pointer; border-radius: 2px;
+}
+
+.ar-about-member h4 { font-size: 1.4rem; color: #0F2861; margin-bottom: 5px; }
+.ar-about-member p { color: #EC1D23; font-weight: bold; font-size: 0.9rem; letter-spacing: 2px; }
+
+/* --- KEYFRAMES --- */
+@keyframes arZoom { from { transform: scale(1); } to { transform: scale(1.1); } }
+@keyframes arFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 1100px) {
+  .ar-about-hero-inner { flex-direction: column; }
+  .ar-about-hero-left { padding: 80px 5%; }
+  .ar-about-main-title { font-size: 4rem; }
+  .ar-about-story-wrapper { flex-direction: column; gap: 60px; }
+  .ar-about-stat-card { right: 0; bottom: -20px; }
+  .ar-about-pillars-grid, .ar-about-team-grid { grid-template-columns: 1fr; }
+}
+
+
+/* --- HERO SECTION --- */
+.ar-about-hero {
+  background: #0F2861;
+  height: 90vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.ar-about-hero-inner {
+  display: flex;
+  height: 100%;
+}
+
+.ar-about-hero-left {
+  flex: 1;
+  background: #0F2861;
+  display: flex;
+  align-items: center;
+  padding-left: 8%;
+  color: #fff;
+  z-index: 5;
+}
+
+.ar-about-hero-right {
+  flex: 1.5; /* Slightly wider for the garage image */
+  position: relative;
+}
+
+.ar-about-hero-img-container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.ar-about-zoom-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: arZoom 20s infinite alternate;
+}
+
+/* THE MINIMAL BLUE OVERLAY */
+.ar-about-blue-overlay {
+  position: absolute;
+  inset: 0;
+  /* This creates a minimal blue wash that blends into the background */
+  background: linear-gradient(
+    90deg, 
+    #0F2861 0%, 
+    rgba(15, 40, 97, 0.6) 30%, 
+    rgba(15, 40, 97, 0.2) 100%
+  );
+  mix-blend-mode: multiply; /* Optional: makes the blue feel more 'in' the image */
+}
+
+/* Adding a secondary vignette for more depth */
+.ar-about-blue-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 20%, rgba(0, 0, 0, 0.4) 100%);
+}
+
+.ar-about-tag { color: #EC1D23; letter-spacing: 6px; font-weight: bold; font-size: 13px; }
+.ar-about-main-title { font-size: 6rem; font-weight: 900; line-height: 0.9; margin: 25px 0; }
+.ar-about-red-glow { color: #EC1D23; text-shadow: 0 0 30px rgba(236, 29, 35, 0.5); }
+
+/* --- OTHER STYLES REMAIN THE SAME --- */
+.ar-about-btn-primary { 
+  background: #EC1D23; color: #fff; border: none; padding: 22px 50px; 
+  font-weight: 900; letter-spacing: 1px; cursor: pointer; transition: 0.4s;
+}
+.ar-about-btn-primary:hover { background: #fff; color: #EC1D23; }
+
+@keyframes arZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.15); }
+}
